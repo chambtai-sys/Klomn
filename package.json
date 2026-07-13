@@ -1,0 +1,26 @@
+{
+  "name": "klomn",
+  "version": "1.0.0-beta.1",
+  "description": "Klomn: A lightweight, zero-dependency Python interpreter in JavaScript. An elegant and modern alternative to Skulpt.",
+  "type": "module",
+  "main": "./lib/interpreter.js",
+  "bin": {
+    "klomn": "./bin/klomn.js"
+  },
+  "scripts": {
+    "test": "node tests/runner.js"
+  },
+  "keywords": [
+    "python",
+    "interpreter",
+    "skulpt",
+    "javascript",
+    "lexer",
+    "parser",
+    "ast",
+    "repl",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT"
+}
