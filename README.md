@@ -28,6 +28,12 @@ print([x * x for x in range(6) if x % 2 == 0])
 
 *Rendering of real terminal output from `klomn examples/data.py`.*
 
+## Trailer
+
+[![Watch the trailer](docs/trailer-poster.jpg)](docs/trailer.mp4)
+
+*Click the poster to watch — 29 seconds — rescue #4, Python in JavaScript. Peace, Jules.*
+
 ## What's new in 2.0
 
 Klomn started life as a beta with the core language: lexer, parser,
